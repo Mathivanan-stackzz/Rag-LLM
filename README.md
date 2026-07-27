@@ -1,8 +1,8 @@
-# 🧠 RAG LLM — Document Intelligence
+#  RAG LLM — Document Intelligence
 
 A full-stack Retrieval-Augmented Generation (RAG) application powered by **Google Gemini** and **ChromaDB**. Upload documents and ask natural language questions — answers are grounded in your content with source citations.
 
-## ✨ Features
+##  Features
 
 - **Multi-format support** — PDF, DOCX, DOC, TXT
 - **Persistent vector store** — ChromaDB stores embeddings locally
@@ -10,7 +10,7 @@ A full-stack Retrieval-Augmented Generation (RAG) application powered by **Googl
 - **Source citations** — see which chunk answered your question
 - **Beautiful dark UI** — glassmorphism, animations, responsive layout
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -21,7 +21,7 @@ A full-stack Retrieval-Augmented Generation (RAG) application powered by **Googl
 | LLM | Google Gemini 1.5 Flash |
 | Embeddings | Google text-embedding-004 |
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Clone & Configure
 
@@ -51,7 +51,7 @@ npm run dev
 
 Open **http://localhost:5173** in your browser.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 RAG/
@@ -74,7 +74,7 @@ RAG/
 └── chroma_db/               # Vector store (auto-created)
 ```
 
-## 🔌 API Reference
+##  API Reference
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
